@@ -1,0 +1,6 @@
+---
+description: Backend-only rule
+globs: "**/*.py"
+---
+
+When editing backend Python files, also say [BACKEND].
